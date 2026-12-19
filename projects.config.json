@@ -1,0 +1,328 @@
+{
+  "owner": "SUJALSPATEL",
+  "showcaseTopic": "profile-showcase",
+  "includeProfileRepo": false,
+  "spawnTile": [
+    9,
+    9
+  ],
+  "freeSlots": [
+    [
+      7,
+      6
+    ],
+    [
+      13,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      12,
+      10
+    ]
+  ],
+  "projects": [
+    {
+      "slug": "skimroom",
+      "name": "Skimroom",
+      "repo": "SUJALSPATEL/Skimroom",
+      "url": "https://github.com/SUJALSPATEL/Skimroom",
+      "structure": "redstone-lab",
+      "structureLabel": "Redstone-powered laboratory",
+      "category": "LLM infrastructure",
+      "concept": "LLM context optimization",
+      "stack": [
+        "TypeScript"
+      ],
+      "shortDescription": "Compresses tool outputs, logs, files and RAG chunks before they reach an LLM context window, with reversible content handling.",
+      "description": "A context-optimization and compression tool designed to shrink tool outputs, logs, files, and RAG chunks before they reach an LLM's context window. It keeps compressed content reversible so the original data is never lost.",
+      "highlights": [
+        [
+          "Context compression",
+          "Shrinks oversized tool output, logs, files and retrieval chunks before they enter the prompt."
+        ],
+        [
+          "Token-cost reduction",
+          "Cuts prompt payload so more of the context budget goes to the actual task."
+        ],
+        [
+          "Reversible content handling",
+          "Keeps a path back to the original content when the model needs full detail."
+        ],
+        [
+          "LLM infrastructure engineering",
+          "Designed as a drop-in optimization layer around the model context window."
+        ]
+      ],
+      "featured": true,
+      "featuredOrder": 1,
+      "tile": [
+        11,
+        3
+      ],
+      "accent": "#e0524a",
+      "labelOffset": [
+        0,
+        -138
+      ]
+    },
+    {
+      "slug": "shade",
+      "name": "Shade",
+      "repo": "SUJALSPATEL/Shade",
+      "url": "https://github.com/SUJALSPATEL/Shade",
+      "structure": "document-fortress",
+      "structureLabel": "Document research fortress",
+      "category": "Multimodal document AI",
+      "concept": "Multimodal document intelligence",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "VLMs",
+        "Neon",
+        "Vector Databases"
+      ],
+      "shortDescription": "Agentic document pipeline for multi-page parsing, complex table extraction and schema-first JSON with visual traceability.",
+      "description": "A layout-agnostic, agentic document intelligence pipeline that automates multi-page parsing, complex table extraction, and schema-first JSON structuring with visual traceability.",
+      "highlights": [
+        [
+          "Multimodal AI",
+          "Uses vision-language models to read layouts that plain text parsing misses."
+        ],
+        [
+          "Complex document processing",
+          "Handles multi-page documents and hard table layouts in one pipeline."
+        ],
+        [
+          "Structured data extraction",
+          "Produces schema-first JSON that downstream systems can trust."
+        ],
+        [
+          "Visual traceability",
+          "Links extracted fields back to the page regions they came from."
+        ]
+      ],
+      "featured": true,
+      "featuredOrder": 2,
+      "tile": [
+        15,
+        5
+      ],
+      "accent": "#f0a35e",
+      "labelOffset": [
+        0,
+        74
+      ]
+    },
+    {
+      "slug": "claribb",
+      "name": "Claribb",
+      "repo": "SUJALSPATEL/Claribb",
+      "url": "https://github.com/SUJALSPATEL/Claribb",
+      "structure": "research-tower",
+      "structureLabel": "AI research tower",
+      "category": "Agentic research",
+      "concept": "Multi-agent systems and persistent memory",
+      "stack": [
+        "TypeScript",
+        "Vector Memory",
+        "Streaming APIs"
+      ],
+      "shortDescription": "Multi-agent collaborative research assistant with persistent vector memory that keeps facts across separate chat sessions.",
+      "description": "A multi-agent collaborative research assistant backed by persistent vector memory that retains facts across separate chat sessions.",
+      "highlights": [
+        [
+          "Stateful agent architecture",
+          "Multiple agents collaborate while holding shared research state."
+        ],
+        [
+          "Persistent memory",
+          "Facts survive beyond a single chat session."
+        ],
+        [
+          "Semantic retrieval",
+          "Recalls relevant knowledge from a vector memory store."
+        ],
+        [
+          "Streaming APIs",
+          "Streams answers as the agents work."
+        ]
+      ],
+      "featured": true,
+      "featuredOrder": 3,
+      "tile": [
+        5,
+        4
+      ],
+      "accent": "#6fd8ff",
+      "labelOffset": [
+        0,
+        84
+      ]
+    },
+    {
+      "slug": "openbooklm",
+      "name": "OpenbookLM",
+      "repo": "SUJALSPATEL/OpenbookLM",
+      "url": "https://github.com/SUJALSPATEL/OpenbookLM",
+      "structure": "grand-library",
+      "structureLabel": "Grand library",
+      "category": "Grounded RAG",
+      "concept": "Grounded RAG and document research",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Supabase",
+        "Cohere"
+      ],
+      "shortDescription": "Open-source research notebook built on a grounded RAG pipeline for document research.",
+      "tile": [
+        14,
+        14
+      ],
+      "accent": "#e3b94f",
+      "labelOffset": [
+        0,
+        88
+      ]
+    },
+    {
+      "slug": "lumen-ex",
+      "name": "Lumen-ex",
+      "repo": "SUJALSPATEL/Lumen-ex",
+      "url": "https://github.com/SUJALSPATEL/Lumen-ex",
+      "structure": "secure-vault",
+      "structureLabel": "Secure vault",
+      "category": "Data sanitization",
+      "concept": "Data sanitization and structured extraction",
+      "stack": [
+        "Python"
+      ],
+      "shortDescription": "Sanitizes sensitive hospital and organization records, then extracts structured records.json output for configuration.",
+      "tile": [
+        16,
+        10
+      ],
+      "accent": "#38d996",
+      "labelOffset": [
+        16,
+        62
+      ]
+    },
+    {
+      "slug": "shell-java",
+      "name": "Shell-Java",
+      "repo": "SUJALSPATEL/Shell-Java",
+      "url": "https://github.com/SUJALSPATEL/Shell-Java",
+      "structure": "underground-workshop",
+      "structureLabel": "Underground engineering workshop",
+      "category": "Systems programming",
+      "concept": "Systems programming and custom shell",
+      "stack": [
+        "Java"
+      ],
+      "shortDescription": "A custom shell implemented in Java through the CodeCrafters shell challenge.",
+      "tile": [
+        6,
+        12
+      ],
+      "accent": "#ff9a3c",
+      "labelOffset": [
+        0,
+        72
+      ]
+    },
+    {
+      "slug": "sarvam-ai",
+      "name": "Sarvam-AI",
+      "repo": "SUJALSPATEL/Sarvam-AI",
+      "url": "https://github.com/SUJALSPATEL/Sarvam-AI",
+      "structure": "enchanting-lab",
+      "structureLabel": "Enchantment / inference laboratory",
+      "category": "AI evaluation",
+      "concept": "AI inference and model evaluation",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "shortDescription": "AI workbench with token metrics and a model diff viewer for speech-recognition models.",
+      "tile": [
+        10,
+        16
+      ],
+      "accent": "#b07cff",
+      "labelOffset": [
+        0,
+        72
+      ]
+    }
+  ],
+  "quests": [
+    {
+      "title": "Skimroom hardening",
+      "repo": "SUJALSPATEL/Skimroom",
+      "note": "Reversible context optimization, durable storage and model-aware token benchmarks.",
+      "status": "In construction"
+    },
+    {
+      "title": "Upstream fixes in review",
+      "links": [
+        {
+          "label": "apache/beam #42002",
+          "url": "https://github.com/apache/beam/pull/42002"
+        },
+        {
+          "label": "gemini-cli #30929",
+          "url": "https://github.com/google-gemini/gemini-cli/pull/30929"
+        },
+        {
+          "label": "gemini-cli #30927",
+          "url": "https://github.com/google-gemini/gemini-cli/pull/30927"
+        },
+        {
+          "label": "DocsGPT #3456",
+          "url": "https://github.com/arc53/DocsGPT/pull/3456"
+        }
+      ],
+      "note": "Open pull requests under review.",
+      "status": "Under review"
+    }
+  ],
+  "advancements": {
+    "firstProject": {
+      "name": "portfolio",
+      "url": "https://github.com/SUJALSPATEL/portfolio"
+    },
+    "firstMerged": {
+      "label": "TabularisDB/tabularis #1651",
+      "url": "https://github.com/TabularisDB/tabularis/pull/1651"
+    },
+    "firstProjectAI": [
+      {
+        "label": "Claribb",
+        "url": "https://github.com/SUJALSPATEL/Claribb"
+      },
+      {
+        "label": "Shade",
+        "url": "https://github.com/SUJALSPATEL/Shade"
+      }
+    ],
+    "redstone": {
+      "label": "Skimroom PR #2 — Introduce Reversible Context Optimization",
+      "url": "https://github.com/SUJALSPATEL/Skimroom/pull/2"
+    }
+  }
+}

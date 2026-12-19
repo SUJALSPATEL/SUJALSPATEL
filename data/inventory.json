@@ -1,0 +1,85 @@
+{
+  "categories": [
+    {
+      "id": "languages",
+      "label": "Languages",
+      "icon": "terminal",
+      "items": [
+        { "name": "TypeScript", "note": "Main language across Skimroom, Shade, Claribb, OpenbookLM and Sarvam-AI." },
+        { "name": "Python", "note": "Used in Shade (VLM pipeline) and Lumen-ex." },
+        { "name": "Java", "note": "Used in Shell-Java." },
+        { "name": "JavaScript", "note": "Used in small supporting scripts and web projects." },
+        { "name": "SQL", "note": "Used for relational storage in Claribb and Shade." },
+        { "name": "Bash", "note": "Shell scripts and tooling in Shell-Java." }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "Backend & APIs",
+      "icon": "gear",
+      "items": [
+        { "name": "Node.js", "note": "Runtime for TypeScript services." },
+        { "name": "REST APIs", "note": "HTTP interfaces for app backends and connector work." },
+        { "name": "SSE streaming", "note": "Streaming responses for research and chat flows." },
+        { "name": "Zod", "note": "Schema validation in Skimroom." },
+        { "name": "MCP connectors", "note": "Upstream presets merged in DocsGPT." }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & LLM engineering",
+      "icon": "crystal",
+      "items": [
+        { "name": "Context optimization", "note": "Skimroom: compression and reversible context handling." },
+        { "name": "RAG pipelines", "note": "OpenbookLM: grounded retrieval over documents." },
+        { "name": "Agentic systems", "note": "Shade and Claribb: tool-using, stateful workflows." },
+        { "name": "Multi-agent systems", "note": "Claribb: collaborative research agents." },
+        { "name": "Vector memory", "note": "Claribb: persistent memory across sessions." },
+        { "name": "VLMs", "note": "Shade: vision-language parsing of documents." },
+        { "name": "Embeddings", "note": "Gemini embeddings and Jina reader in OpenbookLM." },
+        { "name": "Cohere", "note": "Used in OpenbookLM and Claribb." },
+        { "name": "Groq", "note": "Used in Claribb." },
+        { "name": "Google Gemini", "note": "Used in Claribb." },
+        { "name": "OpenAI", "note": "Used in Claribb and OpenbookLM." }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Databases & storage",
+      "icon": "chest",
+      "items": [
+        { "name": "PostgreSQL", "note": "Relational store behind the projects." },
+        { "name": "pgvector", "note": "Vector search inside Postgres." },
+        { "name": "Neon", "note": "Postgres with vector support in Shade." },
+        { "name": "Supabase", "note": "Database and auth in Claribb and OpenbookLM." },
+        { "name": "Vector databases", "note": "Semantic retrieval for Shade, Claribb and OpenbookLM." },
+        { "name": "Durable storage", "note": "Content storage for reversible optimization in Skimroom." }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "Frontend",
+      "icon": "grass",
+      "items": [
+        { "name": "React", "note": "UI for Claribb, OpenbookLM and Sarvam-AI." },
+        { "name": "Next.js", "note": "App framework for Claribb and OpenbookLM." },
+        { "name": "Tailwind CSS", "note": "Styling in Claribb, OpenbookLM and Sarvam-AI." },
+        { "name": "Vite", "note": "Build tool for Sarvam-AI." },
+        { "name": "HTML & CSS", "note": "Base layer for web interfaces." }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "Developer tools & infra",
+      "icon": "anvil",
+      "items": [
+        { "name": "Git", "note": "Version control for every project." },
+        { "name": "GitHub Actions", "note": "CI and scheduled automation, including this README." },
+        { "name": "Docker", "note": "Containerized development environments." },
+        { "name": "Linux", "note": "Daily development environment." },
+        { "name": "Arch Linux", "note": "Primary desktop distribution." },
+        { "name": "Vitest", "note": "Test runner configured in Skimroom." }
+      ]
+    }
+  ]
+}

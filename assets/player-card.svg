@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 150" width="1280" height="150" role="img" aria-label="Player card: Sujal, Builder and Developer, World: Software Engineering, Current focus: AI systems and product engineering, Interests: LLM systems, agentic applications, backend engineering and open source">
+  <defs>
+    <linearGradient id="cardPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1510"/>
+      <stop offset="1" stop-color="#120d0a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer panel -->
+  <rect x="10" y="8" width="1260" height="134" rx="14" fill="url(#cardPanel)" stroke="#3a2a1c" stroke-width="3"/>
+  <rect x="16" y="14" width="1248" height="122" rx="10" fill="none" stroke="#d8a94a" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="32" y="24" width="4" height="102" rx="2" fill="#6cb453"/>
+  <!-- player head icon -->
+  <g transform="translate(48, 40)">
+    <rect width="56" height="56" rx="6" fill="#3a2a1c" stroke="#d8a94a" stroke-opacity="0.5" stroke-width="2"/>
+    <!-- pixel face -->
+    <g shape-rendering="crispEdges">
+      <rect x="12" y="8" width="32" height="10" fill="#3b2a1c"/>
+      <rect x="8" y="16" width="40" height="12" fill="#3b2a1c"/>
+      <rect x="10" y="26" width="36" height="20" fill="#d9a77c"/>
+      <rect x="14" y="30" width="8" height="6" fill="#ffffff"/>
+      <rect x="18" y="32" width="4" height="4" fill="#2a2018"/>
+      <rect x="34" y="30" width="8" height="6" fill="#ffffff"/>
+      <rect x="38" y="32" width="4" height="4" fill="#2a2018"/>
+      <rect x="22" y="40" width="12" height="3" fill="#8f5a3c"/>
+      <rect x="8" y="14" width="40" height="4" fill="#6b4527"/>
+    </g>
+  </g>
+
+  <!-- slot 1: player -->
+  <g transform="translate(124, 26)">
+    <rect width="214" height="104" rx="6" fill="#231b15" stroke="#0c0806" stroke-width="2"/>
+    <line x1="1" y1="2" x2="213" y2="2" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <text x="16" y="30" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#f2c14e">PLAYER</text>
+    <text x="16" y="68" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="28" font-weight="900" fill="#f7efe0">Sujal</text>
+    <text x="16" y="90" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="12" fill="#9a8f80">Sujal Patel</text>
+  </g>
+
+  <!-- slot 2: class -->
+  <g transform="translate(350, 26)">
+    <rect width="214" height="104" rx="6" fill="#231b15" stroke="#0c0806" stroke-width="2"/>
+    <line x1="1" y1="2" x2="213" y2="2" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <text x="16" y="30" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#f2c14e">CLASS</text>
+    <text x="16" y="60" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="19" font-weight="700" fill="#f7efe0">Builder /</text>
+    <text x="16" y="84" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="19" font-weight="700" fill="#f7efe0">Developer</text>
+  </g>
+
+  <!-- slot 3: world -->
+  <g transform="translate(576, 26)">
+    <rect width="214" height="104" rx="6" fill="#231b15" stroke="#0c0806" stroke-width="2"/>
+    <line x1="1" y1="2" x2="213" y2="2" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <text x="16" y="30" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#f2c14e">WORLD</text>
+    <text x="16" y="60" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="19" font-weight="700" fill="#f7efe0">Software</text>
+    <text x="16" y="84" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="19" font-weight="700" fill="#f7efe0">Engineering</text>
+  </g>
+
+  <!-- slot 4: focus -->
+  <g transform="translate(802, 26)">
+    <rect width="214" height="104" rx="6" fill="#231b15" stroke="#0c0806" stroke-width="2"/>
+    <line x1="1" y1="2" x2="213" y2="2" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <text x="16" y="30" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#f2c14e">CURRENT FOCUS</text>
+    <text x="16" y="60" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="700" fill="#f7efe0">AI systems &amp;</text>
+    <text x="16" y="84" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="700" fill="#f7efe0">product engineering</text>
+  </g>
+
+  <!-- slot 5: interests -->
+  <g transform="translate(1028, 26)">
+    <rect width="214" height="104" rx="6" fill="#231b15" stroke="#0c0806" stroke-width="2"/>
+    <line x1="1" y1="2" x2="213" y2="2" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <text x="16" y="30" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#f2c14e">INTERESTS</text>
+    <text x="16" y="55" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" font-weight="700" fill="#f7efe0">LLM systems · agentic apps</text>
+    <text x="16" y="77" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" font-weight="700" fill="#f7efe0">backend engineering</text>
+    <text x="16" y="99" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" font-weight="700" fill="#f7efe0">open source</text>
+  </g>
+</svg>

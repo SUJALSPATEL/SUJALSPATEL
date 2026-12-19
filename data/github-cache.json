@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-19",
+  "repos": [
+    {
+      "name": "apidash",
+      "fullName": "SUJALSPATEL/apidash",
+      "url": "https://github.com/SUJALSPATEL/apidash",
+      "description": "API Dash is a beautiful AI-powered open-source cross-platform (Desktop & Mobile) API Client built using Flutter which can help you easily create & customize your HTTP & GraphQL API requests, visually inspect responses and generate API integration code. A lightweight alternative to postman/insomnia.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-11-25",
+      "stars": 0
+    },
+    {
+      "name": "beam",
+      "fullName": "SUJALSPATEL/beam",
+      "url": "https://github.com/SUJALSPATEL/beam",
+      "description": "Apache Beam is a unified programming model for Batch and Streaming data processing.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-12-18",
+      "stars": 0
+    },
+    {
+      "name": "berty",
+      "fullName": "SUJALSPATEL/berty",
+      "url": "https://github.com/SUJALSPATEL/berty",
+      "description": "Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the network",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-09-02",
+      "stars": 0
+    },
+    {
+      "name": "BhaaratLLB",
+      "fullName": "SUJALSPATEL/BhaaratLLB",
+      "url": "https://github.com/SUJALSPATEL/BhaaratLLB",
+      "description": "Your Legal Document Verifier",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "TypeScript",
+      "pushedAt": "2026-05-17",
+      "stars": 0
+    },
+    {
+      "name": "Careerment",
+      "fullName": "SUJALSPATEL/Careerment",
+      "url": "https://github.com/SUJALSPATEL/Careerment",
+      "description": "A simple API job tracker project",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "career",
+        "dashboard",
+        "job-tracker",
+        "jobs-search"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-04-20",
+      "stars": 0
+    },
+    {
+      "name": "Claribb",
+      "fullName": "SUJALSPATEL/Claribb",
+      "url": "https://github.com/SUJALSPATEL/Claribb",
+      "description": "Your Research Assistant with VECTOR Memory that Remembers Facts throughout Chats.",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "ai",
+        "api",
+        "assistant",
+        "claribb",
+        "claribb-ai",
+        "cohere",
+        "dashboard",
+        "discord",
+        "discover",
+        "groq",
+        "knowledge-graph",
+        "research",
+        "supabase",
+        "typescript",
+        "ui",
+        "vector-database"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-09-15",
+      "stars": 2
+    },
+    {
+      "name": "DevConnectGroupB",
+      "fullName": "SUJALSPATEL/DevConnectGroupB",
+      "url": "https://github.com/SUJALSPATEL/DevConnectGroupB",
+      "description": "Springboot Assignment",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "Java",
+      "pushedAt": "2026-12-16",
+      "stars": 0
+    },
+    {
+      "name": "DocsGPT",
+      "fullName": "SUJALSPATEL/DocsGPT",
+      "url": "https://github.com/SUJALSPATEL/DocsGPT",
+      "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "Python",
+      "pushedAt": "2026-12-19",
+      "stars": 1
+    },
+    {
+      "name": "FileGenius",
+      "fullName": "SUJALSPATEL/FileGenius",
+      "url": "https://github.com/SUJALSPATEL/FileGenius",
+      "description": "Simple File Organizer for all File types and JSON file parser",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "HTML",
+      "pushedAt": "2025-11-16",
+      "stars": 0
+    },
+    {
+      "name": "gemini-cli",
+      "fullName": "SUJALSPATEL/gemini-cli",
+      "url": "https://github.com/SUJALSPATEL/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-12-18",
+      "stars": 0
+    },
+    {
+      "name": "headroom",
+      "fullName": "SUJALSPATEL/headroom",
+      "url": "https://github.com/SUJALSPATEL/headroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "Python",
+      "pushedAt": "2026-09-05",
+      "stars": 0
+    },
+    {
+      "name": "Home-Repair-Service-Hub",
+      "fullName": "SUJALSPATEL/Home-Repair-Service-Hub",
+      "url": "https://github.com/SUJALSPATEL/Home-Repair-Service-Hub",
+      "description": "Springboot Lab-2 Assignment",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "Java",
+      "pushedAt": "2026-12-16",
+      "stars": 0
+    },
+    {
+      "name": "intelligent-vault",
+      "fullName": "SUJALSPATEL/intelligent-vault",
+      "url": "https://github.com/SUJALSPATEL/intelligent-vault",
+      "description": "",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "TypeScript",
+      "pushedAt": "2025-11-15",
+      "stars": 0
+    },
+    {
+      "name": "letta-code",
+      "fullName": "SUJALSPATEL/letta-code",
+      "url": "https://github.com/SUJALSPATEL/letta-code",
+      "description": "Stateful agents that are like people, with memory, identity, and the ability to learn and adapt",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "TypeScript",
+      "pushedAt": "2026-09-22",
+      "stars": 0
+    },
+    {
+      "name": "listenbrainz-server",
+      "fullName": "SUJALSPATEL/listenbrainz-server",
+      "url": "https://github.com/SUJALSPATEL/listenbrainz-server",
+      "description": "Server for the ListenBrainz project, including the front-end (javascript/react) code that it serves and all of the data processing components that LB uses.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-12-07",
+      "stars": 0
+    },
+    {
+      "name": "Lumen-ex",
+      "fullName": "SUJALSPATEL/Lumen-ex",
+      "url": "https://github.com/SUJALSPATEL/Lumen-ex",
+      "description": "Lumen extractor helps hospitals and organizations to sanitize data and get records.json to configure",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "Python",
+      "pushedAt": "2026-11-27",
+      "stars": 0
+    },
+    {
+      "name": "OpenbookLM",
+      "fullName": "SUJALSPATEL/OpenbookLM",
+      "url": "https://github.com/SUJALSPATEL/OpenbookLM",
+      "description": "Your Open-Source NotebookLM",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "ai",
+        "assistant",
+        "cohere",
+        "document-processing",
+        "gemini-embeddings",
+        "jina-reader",
+        "note-taking",
+        "notebooklm",
+        "rag",
+        "rag-pipeline",
+        "typescript",
+        "ui",
+        "vector-database"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-10-28",
+      "stars": 1
+    },
+    {
+      "name": "portfolio",
+      "fullName": "SUJALSPATEL/portfolio",
+      "url": "https://github.com/SUJALSPATEL/portfolio",
+      "description": "First Project and First Web Deployment",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "first-project",
+        "portfolio"
+      ],
+      "language": "CSS",
+      "pushedAt": "2025-10-06",
+      "stars": 0
+    },
+    {
+      "name": "RecipePro",
+      "fullName": "SUJALSPATEL/RecipePro",
+      "url": "https://github.com/SUJALSPATEL/RecipePro",
+      "description": "Enter Your Ingredients, Get your all possible Recipes",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "recipe-api"
+      ],
+      "language": "CSS",
+      "pushedAt": "2026-02-25",
+      "stars": 0
+    },
+    {
+      "name": "Restaurant-Management-System",
+      "fullName": "SUJALSPATEL/Restaurant-Management-System",
+      "url": "https://github.com/SUJALSPATEL/Restaurant-Management-System",
+      "description": "Super Restaurant Management System with Integrated Calculator and Billing",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "assignment",
+        "calculator",
+        "checkout",
+        "javascript",
+        "orders",
+        "receipts",
+        "restaurant-management",
+        "restaurant-tech"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-01-31",
+      "stars": 0
+    },
+    {
+      "name": "Sarvam-AI",
+      "fullName": "SUJALSPATEL/Sarvam-AI",
+      "url": "https://github.com/SUJALSPATEL/Sarvam-AI",
+      "description": "AI with Token Metrics and Model Diff Viewer",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "ai",
+        "assignment",
+        "diff-viewer",
+        "sarvam-ai",
+        "speech-recognition",
+        "token-metrics",
+        "tokenization"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-06-07",
+      "stars": 1
+    },
+    {
+      "name": "Shade",
+      "fullName": "SUJALSPATEL/Shade",
+      "url": "https://github.com/SUJALSPATEL/Shade",
+      "description": "A layout-agnostic, agentic document intelligence pipeline. Automates multi-page document parsing, complex table extraction, and schema-first data structuring with full visual traceability and zero-hallucination validation.",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "agentic-document-extraction",
+        "artifcatory",
+        "document-processing",
+        "intelligent-document-processing",
+        "llm-parsing",
+        "neon",
+        "parsing",
+        "pdf-to-json",
+        "pdf-to-markdown",
+        "python",
+        "vector-database",
+        "vision-language-model",
+        "vlm"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-09-30",
+      "stars": 1
+    },
+    {
+      "name": "Shell-Java",
+      "fullName": "SUJALSPATEL/Shell-Java",
+      "url": "https://github.com/SUJALSPATEL/Shell-Java",
+      "description": "This is a Codecrafter's project of Shell in Java",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "assignment",
+        "codecrafters",
+        "codecrafters-challenge",
+        "java",
+        "shell"
+      ],
+      "language": "Java",
+      "pushedAt": "2026-06-21",
+      "stars": 0
+    },
+    {
+      "name": "Shopkart",
+      "fullName": "SUJALSPATEL/Shopkart",
+      "url": "https://github.com/SUJALSPATEL/Shopkart",
+      "description": "MERN Assignment",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "assignment",
+        "authentication",
+        "cart",
+        "checkout",
+        "ecommerce",
+        "mern-stack",
+        "online-shopping",
+        "orders",
+        "products",
+        "razorpay-payment-gateway",
+        "shipping"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-10-15",
+      "stars": 0
+    },
+    {
+      "name": "Skimroom",
+      "fullName": "SUJALSPATEL/Skimroom",
+      "url": "https://github.com/SUJALSPATEL/Skimroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM.",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-19",
+      "stars": 0
+    },
+    {
+      "name": "SST-WebDev101-term1-activities",
+      "fullName": "SUJALSPATEL/SST-WebDev101-term1-activities",
+      "url": "https://github.com/SUJALSPATEL/SST-WebDev101-term1-activities",
+      "description": "College assignment activities",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "HTML",
+      "pushedAt": "2025-10-07",
+      "stars": 0
+    },
+    {
+      "name": "SUJALSPATEL",
+      "fullName": "SUJALSPATEL/SUJALSPATEL",
+      "url": "https://github.com/SUJALSPATEL/SUJALSPATEL",
+      "description": "Garnishing coriander on github",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "profile-readme"
+      ],
+      "language": "",
+      "pushedAt": "2026-12-19",
+      "stars": 0
+    },
+    {
+      "name": "tabularis",
+      "fullName": "SUJALSPATEL/tabularis",
+      "url": "https://github.com/SUJALSPATEL/tabularis",
+      "description": "Open-source desktop SQL workspace with 3 built-in database drivers and 16 shipped plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-14",
+      "stars": 0
+    },
+    {
+      "name": "waku-agent",
+      "fullName": "SUJALSPATEL/waku-agent",
+      "url": "https://github.com/SUJALSPATEL/waku-agent",
+      "description": "Waku Agent is a local-first AI agent harness you actually own, including loop, memory, eval, all in code built to stay legible as it grows.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-09-21",
+      "stars": 0
+    },
+    {
+      "name": "Wave",
+      "fullName": "SUJALSPATEL/Wave",
+      "url": "https://github.com/SUJALSPATEL/Wave",
+      "description": "Wave Programming Language | git mirror: https://wave-lang.dev/source",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-12-07",
+      "stars": 0
+    }
+  ],
+  "mergedPRs": [
+    {
+      "title": "feat(connectors): add Supabase MCP connector preset",
+      "url": "https://github.com/arc53/DocsGPT/pull/2961",
+      "owner": "arc53",
+      "repo": "DocsGPT",
+      "fullName": "arc53/DocsGPT",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "feat(connectors): add Neon MCP connector preset",
+      "url": "https://github.com/arc53/DocsGPT/pull/3056",
+      "owner": "arc53",
+      "repo": "DocsGPT",
+      "fullName": "arc53/DocsGPT",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "M1: Core runtime foundation with JSON compaction",
+      "url": "https://github.com/SUJALSPATEL/Skimroom/pull/1",
+      "owner": "SUJALSPATEL",
+      "repo": "Skimroom",
+      "fullName": "SUJALSPATEL/Skimroom",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Introduce Reversible Context Optimization",
+      "url": "https://github.com/SUJALSPATEL/Skimroom/pull/2",
+      "owner": "SUJALSPATEL",
+      "repo": "Skimroom",
+      "fullName": "SUJALSPATEL/Skimroom",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Add Durable Content Storage and Harden Optimization Safety",
+      "url": "https://github.com/SUJALSPATEL/Skimroom/pull/3",
+      "owner": "SUJALSPATEL",
+      "repo": "Skimroom",
+      "fullName": "SUJALSPATEL/Skimroom",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Add Model-Aware Token Estimation and Optimization Benchmarks",
+      "url": "https://github.com/SUJALSPATEL/Skimroom/pull/4",
+      "owner": "SUJALSPATEL",
+      "repo": "Skimroom",
+      "fullName": "SUJALSPATEL/Skimroom",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "feat(data-grid): add selection summary",
+      "url": "https://github.com/TabularisDB/tabularis/pull/1651",
+      "owner": "TabularisDB",
+      "repo": "tabularis",
+      "fullName": "TabularisDB/tabularis",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "refactor(data-grid): move identity estimator to utility",
+      "url": "https://github.com/TabularisDB/tabularis/pull/1746",
+      "owner": "TabularisDB",
+      "repo": "tabularis",
+      "fullName": "TabularisDB/tabularis",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "feat(data-grid): support multi-column sorting",
+      "url": "https://github.com/TabularisDB/tabularis/pull/1764",
+      "owner": "TabularisDB",
+      "repo": "tabularis",
+      "fullName": "TabularisDB/tabularis",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "fix(data-grid): address multi-column sort follow-ups",
+      "url": "https://github.com/TabularisDB/tabularis/pull/1843",
+      "owner": "TabularisDB",
+      "repo": "tabularis",
+      "fullName": "TabularisDB/tabularis",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "fix(whale): lower bool-to-float conversions through u8",
+      "url": "https://github.com/wavefnd/Wave/pull/1283",
+      "owner": "wavefnd",
+      "repo": "Wave",
+      "fullName": "wavefnd/Wave",
+      "date": "2026-12-09"
+    }
+  ],
+  "openPRs": [
+    {
+      "title": "feat(python): add IntervalJoin transform and YAML provider",
+      "url": "https://github.com/apache/beam/pull/42002",
+      "owner": "apache",
+      "repo": "beam",
+      "fullName": "apache/beam",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "feat: add steering and queued follow-ups to running agents",
+      "url": "https://github.com/arc53/DocsGPT/pull/3456",
+      "owner": "arc53",
+      "repo": "DocsGPT",
+      "fullName": "arc53/DocsGPT",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "fix(core): prevent background log collisions when PIDs are reused",
+      "url": "https://github.com/google-gemini/gemini-cli/pull/30927",
+      "owner": "google-gemini",
+      "repo": "gemini-cli",
+      "fullName": "google-gemini/gemini-cli",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "fix(core): prevent execStreaming cancellation hangs",
+      "url": "https://github.com/google-gemini/gemini-cli/pull/30929",
+      "owner": "google-gemini",
+      "repo": "gemini-cli",
+      "fullName": "google-gemini/gemini-cli",
+      "date": "2026-12-18"
+    }
+  ]
+}
