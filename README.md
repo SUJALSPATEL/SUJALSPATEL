@@ -90,7 +90,6 @@ Every build, its map identity, engineering focus, stack and repository link. Thi
 | <img src="assets/icons/lumen-ex.svg" width="26" height="26" alt=""> **Lumen-ex**<br><sub>Secure vault · Data sanitization and structured extraction</sub> | Sanitizes sensitive hospital and organization records, then extracts structured records.json output for configuration. | `Python` | [Repository →](https://github.com/SUJALSPATEL/Lumen-ex) |
 | <img src="assets/icons/shell-java.svg" width="26" height="26" alt=""> **Shell-Java**<br><sub>Underground engineering workshop · Systems programming and custom shell</sub> | A custom shell implemented in Java through the CodeCrafters shell challenge. | `Java` | [Repository →](https://github.com/SUJALSPATEL/Shell-Java) |
 | <img src="assets/icons/sarvam-ai.svg" width="26" height="26" alt=""> **Sarvam-AI**<br><sub>Enchantment / inference laboratory · AI inference and model evaluation</sub> | AI workbench with token metrics and a model diff viewer for speech-recognition models. | `TypeScript` `React` `Vite` `Tailwind CSS` | [Repository →](https://github.com/SUJALSPATEL/Sarvam-AI) |
-
 <!-- PROJECTS:END -->
 <BR><BR>
 ## Developer Inventory
@@ -118,7 +117,6 @@ The manifest below lists the same slots as text. Hover an item to read where it 
 Milestones from the public GitHub history. The counts and repository lists come from the GitHub API on every refresh.
 
 <!-- ADVANCEMENTS:START -->
-
 <table>
 <tr>
 <td align="center" width="33%">
@@ -129,17 +127,17 @@ Milestones from the public GitHub history. The counts and repository lists come 
 <td align="center" width="33%">
 <img src="assets/advancements/stone-age.svg" width="54" height="54" alt=""><br>
 <b>Stone Age</b><br>
-<sub>Merged 11 pull requests so far.<br>First upstream merge: <a href="https://github.com/arc53/DocsGPT/pull/3056">arc53/DocsGPT #3056</a><BR><BR></sub>
+<sub>Merged 12 pull requests so far.<br>First upstream merge: <a href="https://github.com/arc53/DocsGPT/pull/3056">arc53/DocsGPT #3056</a><BR><BR></sub>
 </td>
 <td align="center" width="33%">
 <img src="assets/advancements/into-the-nether.svg" width="54" height="54" alt=""><br>
 <b>Into the Nether</b><br>
-<sub>Crossed into 6 upstream codebases.<br><BR></sub>
+<sub>Crossed into 3 upstream codebases.<br><BR></sub>
 </td>
 </tr>
 <BR>
 <tr>
-<td align="center" width="33%"><Br>
+<td align="center" width="33%"><BR>
 <img src="assets/advancements/enchanter.svg" width="54" height="54" alt=""><br>
 <b>Enchanter</b><br>
 <sub>Shipped AI-powered products.<br><a href="https://github.com/SUJALSPATEL/Claribb">Claribb</a> · <a href="https://github.com/SUJALSPATEL/Shade">Shade</a></sub>
@@ -147,12 +145,12 @@ Milestones from the public GitHub history. The counts and repository lists come 
 <td align="center" width="33%"><BR>
 <img src="assets/advancements/redstone-engineer.svg" width="54" height="54" alt=""><br>
 <b>Redstone Engineer</b><br>
-<sub>Built complex engineering systems.<br><a href="https://github.com/SUJALSPATEL/Skimroom/pull/2">Skimroom PR #2 — Introduce Reversible Context Optimization</a> · 4 PRs merged in Skimroom</sub>
+<sub>Built complex engineering systems.<br><a href="https://github.com/SUJALSPATEL/Skimroom/pull/2">Skimroom PR #2 — Introduce Reversible Context Optimization</a> · 5 PRs merged in Skimroom</sub>
 </td>
 <td align="center" width="33%"><BR>
 <img src="assets/advancements/beaconator.svg" width="54" height="54" alt=""><br>
 <b>Beaconator</b><br>
-<sub>Open-source milestone.<br>11 merged PRs across 4 repositories · 4 open PRs in review</sub>
+<sub>Open-source milestone.<br>12 merged PRs across 4 repositories · 4 open PRs in review</sub>
 </td>
 </tr>
 </table>

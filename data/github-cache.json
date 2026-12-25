@@ -1,6 +1,18 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-25",
   "repos": [
+    {
+      "name": "agent-orchestrator",
+      "fullName": "SUJALSPATEL/agent-orchestrator",
+      "url": "https://github.com/SUJALSPATEL/agent-orchestrator",
+      "description": "orchestrates between agents and assigns the tasks as per efforts and cost.",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "Rust",
+      "pushedAt": "2026-12-24",
+      "stars": 0
+    },
     {
       "name": "apidash",
       "fullName": "SUJALSPATEL/apidash",
@@ -9,8 +21,8 @@
       "fork": true,
       "archived": false,
       "topics": [],
-      "language": "",
-      "pushedAt": "2026-11-25",
+      "language": "Dart",
+      "pushedAt": "2026-12-22",
       "stars": 0
     },
     {
@@ -116,7 +128,7 @@
       "archived": false,
       "topics": [],
       "language": "Python",
-      "pushedAt": "2026-12-19",
+      "pushedAt": "2026-12-23",
       "stars": 1
     },
     {
@@ -164,7 +176,7 @@
       "archived": false,
       "topics": [],
       "language": "Java",
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-21",
       "stars": 0
     },
     {
@@ -334,7 +346,7 @@
         "vlm"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-09-30",
+      "pushedAt": "2026-12-24",
       "stars": 1
     },
     {
@@ -388,7 +400,19 @@
       "archived": false,
       "topics": [],
       "language": "TypeScript",
-      "pushedAt": "2026-12-19",
+      "pushedAt": "2026-12-22",
+      "stars": 0
+    },
+    {
+      "name": "SP-portfolio",
+      "fullName": "SUJALSPATEL/SP-portfolio",
+      "url": "https://github.com/SUJALSPATEL/SP-portfolio",
+      "description": "my portfolio website",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-24",
       "stars": 0
     },
     {
@@ -413,8 +437,8 @@
       "topics": [
         "profile-readme"
       ],
-      "language": "",
-      "pushedAt": "2026-12-19",
+      "language": "JavaScript",
+      "pushedAt": "2026-12-25",
       "stars": 0
     },
     {
@@ -502,6 +526,14 @@
       "repo": "Skimroom",
       "fullName": "SUJALSPATEL/Skimroom",
       "date": "2026-12-17"
+    },
+    {
+      "title": "feat: integrate Gemini CLI with Skimroom",
+      "url": "https://github.com/SUJALSPATEL/Skimroom/pull/5",
+      "owner": "SUJALSPATEL",
+      "repo": "Skimroom",
+      "fullName": "SUJALSPATEL/Skimroom",
+      "date": "2026-12-21"
     },
     {
       "title": "feat(data-grid): add selection summary",
