@@ -1071,7 +1071,7 @@ function buildProjectList(cfg, repos) {
 const iconFor = (p) => (ICON_BY_SLUG[p.slug] ? p.slug : 'outpost');
 const stackChips = (stack) => (stack && stack.length ? stack.map((s) => '`' + s + '`').join(' ') : '—');
 
-function renderProjects(cfg, projects, remote) {
+function renderProjects(projects) {
   const lines = [];
   lines.push('| Build | Engineering focus | Stack | Repository |');
   lines.push('| :--- | :--- | :--- | :--- |');
@@ -1082,10 +1082,6 @@ function renderProjects(cfg, projects, remote) {
       `| <img src="assets/icons/${iconFor(p)}.svg" width="26" height="26" alt=""> **${p.name}**<br><sub>${sub}</sub> | ${desc} | ${stackChips(p.stack)} | [Repository →](${p.url}) |`
     );
   }
-  lines.push('');
-  lines.push(
-    `<sub>${projects.length} builds mapped · refreshed ${remote.date || today()} · new repos with the <code>${esc(cfg.showcaseTopic || 'profile-showcase')}</code> topic appear here and on the map automatically.</sub>`
-  );
   return lines.join('\n');
 }
 
@@ -1111,18 +1107,14 @@ function renderAdvancements(cfg, projects, remote) {
     upstreamMap.get(pr.fullName).push(pr);
   }
   const upstream = [...upstreamMap.keys()].sort((a, b) => a.localeCompare(b));
-  const originals = projects.filter((p) => !p.discovered || true).length;
   const aiProjects = projects.filter((p) => /ai|agent|llm|rag|document|research|memory|inference/i.test(`${p.category} ${p.concept} ${p.description || ''}`));
   const sk = merged.filter((pr) => pr.fullName.toLowerCase() === 'sujalspatel/skimroom');
   const adv = cfg.advancements || {};
 
-  const searchUrl = (full) =>
-    `https://github.com/${full}/pulls?q=${encodeURIComponent(`is:pr author:${cfg.owner} is:merged`)}`;
-  const upLinks = upstream.map((u) => `[${u}](${searchUrl(u)})`).join(', ') || 'none yet';
   const toHtmlLinks = (md) =>
     String(md).replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, (_, label, url) => `<a href="${url.replace(/&/g, '&amp;')}">${label}</a>`);
-  const card = (icon, title, desc, evidence) =>
-    `<td align="center" width="33%">\n<img src="assets/advancements/${icon}.svg" width="54" height="54" alt=""><br>\n<b>${title}</b><br>\n<sub>${esc(desc)}<br>${toHtmlLinks(evidence)}</sub>\n</td>`;
+  const card = (icon, title, desc, evidence, pad = '') =>
+    `<td align="center" width="33%">${pad}\n<img src="assets/advancements/${icon}.svg" width="54" height="54" alt=""><br>\n<b>${title}</b><br>\n<sub>${esc(desc)}<br>${toHtmlLinks(evidence)}</sub>\n</td>`;
 
   const cards = [];
   cards.push(
@@ -1130,7 +1122,7 @@ function renderAdvancements(cfg, projects, remote) {
       'getting-wood',
       'Getting Wood',
       'Spawned the first project.',
-      `[${esc(adv.firstProject?.name || 'portfolio')}](${adv.firstProject?.url || `https://github.com/${cfg.owner}/${adv.firstProject?.name || 'portfolio'}`}) — first web deployment`
+      `[${esc(adv.firstProject?.name || 'portfolio')}](${adv.firstProject?.url || `https://github.com/${cfg.owner}/${adv.firstProject?.name || 'portfolio'}`}) — first web deployment<BR><BR>`
     )
   );
   cards.push(
@@ -1138,7 +1130,7 @@ function renderAdvancements(cfg, projects, remote) {
       'stone-age',
       'Stone Age',
       `Merged ${merged.length} pull request${merged.length === 1 ? '' : 's'} so far.`,
-      `First upstream merge: [${esc(adv.firstMerged?.label || 'first merged PR')}](${adv.firstMerged?.url || '#'})`
+      `First upstream merge: [${esc(adv.firstMerged?.label || 'first merged PR')}](${adv.firstMerged?.url || '#'})<BR><BR>`
     )
   );
   cards.push(
@@ -1146,7 +1138,7 @@ function renderAdvancements(cfg, projects, remote) {
       'into-the-nether',
       'Into the Nether',
       `Crossed into ${upstream.length} upstream codebase${upstream.length === 1 ? '' : 's'}.`,
-      `Merged PRs in: ${upLinks}`
+      '<BR>'
     )
   );
   cards.push(
@@ -1154,7 +1146,8 @@ function renderAdvancements(cfg, projects, remote) {
       'enchanter',
       'Enchanter',
       'Shipped AI-powered products.',
-      (adv.firstProjectAI || []).map((x) => `[${esc(x.label)}](${x.url})`).join(' · ') || `${aiProjects.length} AI builds`
+      (adv.firstProjectAI || []).map((x) => `[${esc(x.label)}](${x.url})`).join(' · ') || `${aiProjects.length} AI builds`,
+      '<BR>'
     )
   );
   cards.push(
@@ -1162,7 +1155,8 @@ function renderAdvancements(cfg, projects, remote) {
       'redstone-engineer',
       'Redstone Engineer',
       'Built complex engineering systems.',
-      `[${esc(adv.redstone?.label || 'Skimroom')}](${adv.redstone?.url || '#'})` + (sk.length ? ` · ${sk.length} PRs merged in Skimroom` : '')
+      `[${esc(adv.redstone?.label || 'Skimroom')}](${adv.redstone?.url || '#'})` + (sk.length ? ` · ${sk.length} PRs merged in Skimroom` : ''),
+      '<BR>'
     )
   );
   cards.push(
@@ -1170,13 +1164,13 @@ function renderAdvancements(cfg, projects, remote) {
       'beaconator',
       'Beaconator',
       'Open-source milestone.',
-      `${merged.length} merged PRs across ${new Set(merged.map((m) => m.fullName)).size} repositories · ${open.length} open PR${open.length === 1 ? '' : 's'} in review`
+      `${merged.length} merged PRs across ${new Set(merged.map((m) => m.fullName)).size} repositories · ${open.length} open PR${open.length === 1 ? '' : 's'} in review`,
+      '<BR>'
     )
   );
 
   const html =
-    `**Verified from public GitHub data (${remote.date || today()}):** ${merged.length} merged pull request${merged.length === 1 ? '' : 's'} · ${upstream.length} upstream repositor${upstream.length === 1 ? 'y' : 'ies'} · ${open.length} open pull request${open.length === 1 ? '' : 's'} in review · ${originals} original builds.\n\n` +
-    `<table>\n<tr>\n${cards.slice(0, 3).join('\n')}\n</tr>\n<tr>\n${cards.slice(3).join('\n')}\n</tr>\n</table>`;
+    `<table>\n<tr>\n${cards.slice(0, 3).join('\n')}\n</tr>\n<BR>\n<tr>\n${cards.slice(3).join('\n')}\n</tr>\n</table>`;
   return html;
 }
 
@@ -1201,6 +1195,11 @@ function renderQuests(cfg, remote) {
 function replaceSection(text, startMarker, endMarker, content) {
   const si = text.indexOf(startMarker);
   const ei = text.indexOf(endMarker);
+  // Both markers gone means the section was removed from the README on purpose.
+  if (si === -1 && ei === -1) {
+    console.log(`Skipping ${startMarker}: section not present in README.md`);
+    return text;
+  }
   if (si === -1 || ei === -1 || ei < si) throw new Error(`Missing markers ${startMarker} / ${endMarker} in README.md`);
   return text.slice(0, si + startMarker.length) + '\n' + content.trim() + '\n' + text.slice(ei);
 }
@@ -1239,7 +1238,7 @@ async function main() {
 
   // README
   let readme = fs.readFileSync(README_PATH, 'utf8');
-  readme = replaceSection(readme, '<!-- PROJECTS:START -->', '<!-- PROJECTS:END -->', renderProjects(cfg, projects, remote));
+  readme = replaceSection(readme, '<!-- PROJECTS:START -->', '<!-- PROJECTS:END -->', renderProjects(projects));
   readme = replaceSection(readme, '<!-- INVENTORY:START -->', '<!-- INVENTORY:END -->', renderInventory(inv));
   readme = replaceSection(readme, '<!-- ADVANCEMENTS:START -->', '<!-- ADVANCEMENTS:END -->', renderAdvancements(cfg, projects, remote));
   readme = replaceSection(readme, '<!-- QUESTS:START -->', '<!-- QUESTS:END -->', renderQuests(cfg, remote));
