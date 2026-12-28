@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "repos": [
     {
       "name": "agent-orchestrator",
@@ -128,7 +128,7 @@
       "archived": false,
       "topics": [],
       "language": "Python",
-      "pushedAt": "2026-12-27",
+      "pushedAt": "2026-12-28",
       "stars": 1
     },
     {
@@ -254,6 +254,18 @@
       "stars": 1
     },
     {
+      "name": "PictoPy",
+      "fullName": "SUJALSPATEL/PictoPy",
+      "url": "https://github.com/SUJALSPATEL/PictoPy",
+      "description": "A privacy-first, desktop image gallery. It detects objects, events, and clusters faces using local AI. ",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-12-21",
+      "stars": 0
+    },
+    {
       "name": "portfolio",
       "fullName": "SUJALSPATEL/portfolio",
       "url": "https://github.com/SUJALSPATEL/portfolio",
@@ -301,6 +313,18 @@
       ],
       "language": "JavaScript",
       "pushedAt": "2026-01-31",
+      "stars": 0
+    },
+    {
+      "name": "Rocket.Chat",
+      "fullName": "SUJALSPATEL/Rocket.Chat",
+      "url": "https://github.com/SUJALSPATEL/Rocket.Chat",
+      "description": "Open-source, secure collaboration for defense and government.",
+      "fork": true,
+      "archived": false,
+      "topics": [],
+      "language": "",
+      "pushedAt": "2026-12-26",
       "stars": 0
     },
     {
@@ -438,7 +462,7 @@
         "profile-readme"
       ],
       "language": "JavaScript",
-      "pushedAt": "2026-12-27",
+      "pushedAt": "2026-12-28",
       "stars": 0
     },
     {
