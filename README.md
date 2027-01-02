@@ -150,7 +150,7 @@ Milestones from the public GitHub history. The counts and repository lists come 
 <td align="center" width="33%"><BR>
 <img src="assets/advancements/beaconator.svg" width="54" height="54" alt=""><br>
 <b>Beaconator</b><br>
-<sub>Open-source milestone.<br>12 merged PRs across 4 repositories · 5 open PRs in review</sub>
+<sub>Open-source milestone.<br>12 merged PRs across 4 repositories · 3 open PRs in review</sub>
 </td>
 </tr>
 </table>
